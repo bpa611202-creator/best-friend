@@ -1,0 +1,2 @@
+# BEST FRIEND — prototype
+Requires Node.js 18+; run npm install then npm start. Deploy to an HTTPS Node host supporting WebSockets. No paid API keys required. Two-person rooms, no accounts or persistent chat. Personal media transfers directly (50 MB limit). Play/pause synchronization is approximate. STUN-only connections may fail; TURN not included. Background audio/mic depend on browser policies. No production security audit or cross-device test performed. Not a deployed service.
